@@ -1,0 +1,28 @@
+{
+  "placeholderNote": "Replace the postcode and address with a real property. The placeholder returns an error.",
+  "examples": [
+    {"path": "/address/autocomplete", "params": {"query": "EC2R 8AH", "limit": 5}},
+    {"path": "/property/valuation", "params": {"postcode": "ZZ1 1ZZ", "address": "14 Example Avenue"}, "placeholder": true},
+    {"path": "/property/rental-valuation", "params": {"postcode": "ZZ1 1ZZ", "address": "14 Example Avenue"}, "placeholder": true},
+    {"path": "/property/sold-prices", "params": {"postcode": "EC2Y 8BN", "limit": 5}},
+    {"path": "/property/sold-comparables", "params": {"postcode": "EC2Y 8BN"}},
+    {"path": "/area/sold-prices", "params": {"area": "EC2Y", "limit": 5}},
+    {"path": "/area/rents", "params": {"postcode": "M1 1AE"}},
+    {"path": "/area/yields", "params": {"postcode": "M1 1AE"}},
+    {"path": "/area/market-activity", "params": {"postcode": "EC2Y 8BN"}},
+    {"path": "/property/attributes", "params": {"postcode": "ZZ1 1ZZ", "address": "14 Example Avenue"}, "placeholder": true},
+    {"path": "/epc/search", "params": {"postcode": "EC2Y 8BN"}},
+    {"path": "/council-tax/lookup", "params": {"postcode": "EC2Y 8BN"}},
+    {"path": "/planning/constraints", "params": {"postcode": "EC2Y 8BN"}},
+    {"path": "/property/flood-risk", "params": {"postcode": "EC2Y 8BN"}},
+    {"path": "/land-registry/titles/{titleNumber}", "pathParams": {"titleNumber": "AB123456"}, "placeholder": true, "note": "Replace AB123456 with a real title number. The placeholder returns an error."},
+    {"path": "/crime/by-postcode", "params": {"postcode": "EC2R 8AH", "months": 3}},
+    {"path": "/schools/search", "params": {"postcode": "EC2Y 8BN", "radius": 1, "limit": 5}},
+    {"path": "/area/demographics", "params": {"postcode": "EC2Y 8BN"}},
+    {"path": "/connectivity/broadband", "params": {"postcode": "EC2Y 8BN"}},
+    {"path": "/hpi", "params": {"region": "london"}},
+    {"path": "/mortgage-rates", "params": {"term": "2year", "ltv": "75", "limit": 6}},
+    {"path": "/bank-rates", "params": {"limit": 6}},
+    {"path": "/sdlt/calculate", "method": "post", "body": {"propertyType": "residential", "propertyPrice": 350000, "firstTimeBuyer": false, "higherRate": false, "ukResident": true}}
+  ]
+}

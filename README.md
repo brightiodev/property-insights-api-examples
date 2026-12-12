@@ -142,7 +142,57 @@ if __name__ == "__main__":
     print(recommended["value"], recommended["confidence"])
 ```
 
-The JavaScript and Python examples are also in the [`examples`](examples) folder.
+## Examples by endpoint
+
+The [`examples`](examples) folder has one request per endpoint in curl, JavaScript and Python. The [examples index](examples/README.md) lists every file with its credit cost and a link to the reference page.
+
+### Property valuation and sold prices API
+
+Valuations, rental valuations, sold prices, comparables, area rents, yields and market activity.
+Files: [`examples/property-analysis`](examples/property-analysis). Docs: [property valuation](https://propertyinsights.co.uk/api-docs/property-valuation), [sold prices](https://propertyinsights.co.uk/api-docs/sold-prices).
+
+### EPC, council tax, planning and flood risk API
+
+EPC certificates, property attributes, council tax bands, planning constraints and flood risk.
+Files: [`examples/property-due-diligence`](examples/property-due-diligence). Docs: [EPC API](https://propertyinsights.co.uk/epc-api), [council tax](https://propertyinsights.co.uk/api-docs/council-tax).
+
+### Land Registry API
+
+Title documents and what is available to order for a title number.
+Files: [`examples/land-registry`](examples/land-registry). Docs: [Land Registry API](https://propertyinsights.co.uk/land-registry-api).
+
+### Crime, schools, demographics and broadband API
+
+Police UK crime by postcode, schools, census demographics and broadband speeds.
+Files: [`examples/location-intelligence`](examples/location-intelligence). Docs: [crime statistics](https://propertyinsights.co.uk/api-docs/crime-statistics).
+
+### House price index, mortgage rates and bank rate API
+
+UK House Price Index by region, mortgage rates and the Bank of England base rate.
+Files: [`examples/market-data`](examples/market-data). Docs: [house price index](https://propertyinsights.co.uk/api-docs/house-price-index).
+
+### Address autocomplete API
+
+UK address search by postcode or partial address. Autocomplete calls are free.
+Files: [`examples/address-and-identity`](examples/address-and-identity). Docs: [address autocomplete](https://propertyinsights.co.uk/api-docs/address-autocomplete).
+
+### Stamp duty API
+
+SDLT, LTT and LBTT calculations.
+Files: [`examples/property-finance`](examples/property-finance). Docs: [stamp duty](https://propertyinsights.co.uk/api-docs/stamp-duty-land-tax).
+
+## OpenAPI spec
+
+[`openapi.json`](openapi.json) is a copy of the live OpenAPI 3.1 spec at https://propertyinsights.co.uk/api/v1/openapi.json. Use it to generate a client or import the API into Postman or Insomnia.
+
+To refresh the spec and rebuild the examples:
+
+```bash
+curl -s https://propertyinsights.co.uk/api/v1/openapi.json -o openapi.json
+python3 scripts/generate.py
+```
+
+The requests come from [`examples.json`](examples.json). Add an entry there to add an example.
 
 ## Errors
 
